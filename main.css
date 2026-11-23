@@ -168,7 +168,7 @@ ul li a.active {
 }
 
 .fixed-bg {
-  background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url("background.jpg");
+  background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url("img/background.jpg");
   min-height: 500px;
   background-attachment: scroll;
   background-position: center;
@@ -306,14 +306,14 @@ ul li a.active {
   animation-delay: var(--delai, 0s);
 }
 
-.sprite.clown   { background-image: url("clown.png"); }
-.sprite.captain { background-image: url("captain.png"); }
-.sprite.med { background-image: url("med.png"); }
-.sprite.chef { background-image: url("chef.png"); }
-.sprite.jani { background-image: url("jani.png"); }
-.sprite.sci { background-image: url("sci.png"); }
-.sprite.engi { background-image: url("engi.png"); }
-.sprite.sec { background-image: url("sec.png"); }
+.sprite.clown   { background-image: url("img/clown.png"); }
+.sprite.captain { background-image: url("img/captain.png"); }
+.sprite.med { background-image: url("img/med.png"); }
+.sprite.chef { background-image: url("img/chef.png"); }
+.sprite.jani { background-image: url("img/jani.png"); }
+.sprite.sci { background-image: url("img/sci.png"); }
+.sprite.engi { background-image: url("img/engi.png"); }
+.sprite.sec { background-image: url("img/sec.png"); }
 
 .perso::after {
   content: "";
